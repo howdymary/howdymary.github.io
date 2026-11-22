@@ -97,3 +97,9 @@ button,a,input,select{touch-action:manipulation}
 /* The narrative's single-scenario chart stays readable without stretching. */
 .progression-figure img{max-width:540px;margin-inline:auto}
 .prose #training-runs{scroll-margin-top:32px}
+
+/* Recorded videos share the article's established materials and typography. */
+.latest-film>video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#101512}
+.history-film video{aspect-ratio:16/9;object-fit:contain;max-height:none}
+.prose code{font-family:var(--mono);font-size:.82em;overflow-wrap:anywhere;background:#e6e8df;padding:.08em .24em;border-radius:2px}
+.prose .overview-title a{font-style:normal}
